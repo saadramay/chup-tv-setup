@@ -14,6 +14,10 @@
     "selgate": {
       "version": "26.10.19-1513",
       "url": "https://github.com/saadramay/chup-tv-setup/releases/download/chup-tv-selgate-26.10.19-1513/chup-tv-selgate-26.10.19-1513.apk"
+    },
+    "ukmsc": {
+      "version": "26.12.22-1306",
+      "url": "https://github.com/saadramay/chup-tv-setup/releases/download/chup-tv-ukmsc-26.12.22-1306/chup-tv-ukmsc-26.12.22-1306.apk"
     }
   }
 }
